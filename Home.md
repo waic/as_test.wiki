@@ -1,1 +1,1 @@
-Welcome to the as_testfile2015 wiki!
+Welcome to the as_test wiki!
