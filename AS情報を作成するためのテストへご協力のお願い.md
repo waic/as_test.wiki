@@ -51,14 +51,10 @@
 | section 要素内の h1 要素 | [WAIC-TEST-0011-02](https://github.com/waic/as_test/blob/master/WAIC-TEST/HTML/WAIC-TEST-0011-02.txt) | [WAIC-CODE-0011-02](https://waic.github.io/as_test/WAIC-CODE/WAIC-CODE-0011-02) |
 | h1 要素〜 h6 要素へ直接移動して読み上げられるかの確認 | [WAIC-TEST-0011-03](https://github.com/waic/as_test/blob/master/WAIC-TEST/HTML/WAIC-TEST-0011-03.txt) | [WAIC-CODE-0011-01](https://waic.github.io/as_test/WAIC-CODE/WAIC-CODE-0011-01) |
 | テキスト入力フィールドとラベル (label 要素) | [WAIC-TEST-0012-01](https://github.com/waic/as_test/blob/master/WAIC-TEST/HTML/WAIC-TEST-0012-01.txt) | [WAIC-CODE-0012-01](https://waic.github.io/as_test/WAIC-CODE/WAIC-CODE-0012-01) |
-| チェックボックスとラベル (label 要素)
- | [WAIC-TEST-0012-02](https://github.com/waic/as_test/blob/master/WAIC-TEST/HTML/WAIC-TEST-0012-02.txt) | [WAIC-CODE-0012-02](https://waic.github.io/as_test/WAIC-CODE/WAIC-CODE-0012-02) |
-| ラジオボタンとラベル (label 要素)
- | [WAIC-TEST-0012-03](https://github.com/waic/as_test/blob/master/WAIC-TEST/HTML/WAIC-TEST-0012-03.txt) | [WAIC-CODE-0012-03](https://waic.github.io/as_test/WAIC-CODE/WAIC-CODE-0012-03) |
-| セレクトメニューとラベル (title 属性)
- | [WAIC-TEST-0012-04](https://github.com/waic/as_test/blob/master/WAIC-TEST/HTML/WAIC-TEST-0012-04.txt) | [WAIC-CODE-0012-04](https://waic.github.io/as_test/WAIC-CODE/WAIC-CODE-0012-04) |
-| テキスト入力フィールドとラベル (title 属性)
- | [WAIC-TEST-0012-05](https://github.com/waic/as_test/blob/master/WAIC-TEST/HTML/WAIC-TEST-0012-05.txt) | [WAIC-CODE-0012-05](https://waic.github.io/as_test/WAIC-CODE/WAIC-CODE-0012-05) |
+| チェックボックスとラベル (label 要素) | [WAIC-TEST-0012-02](https://github.com/waic/as_test/blob/master/WAIC-TEST/HTML/WAIC-TEST-0012-02.txt) | [WAIC-CODE-0012-02](https://waic.github.io/as_test/WAIC-CODE/WAIC-CODE-0012-02) |
+| ラジオボタンとラベル (label 要素) | [WAIC-TEST-0012-03](https://github.com/waic/as_test/blob/master/WAIC-TEST/HTML/WAIC-TEST-0012-03.txt) | [WAIC-CODE-0012-03](https://waic.github.io/as_test/WAIC-CODE/WAIC-CODE-0012-03) |
+| セレクトメニューとラベル (title 属性) | [WAIC-TEST-0012-04](https://github.com/waic/as_test/blob/master/WAIC-TEST/HTML/WAIC-TEST-0012-04.txt) | [WAIC-CODE-0012-04](https://waic.github.io/as_test/WAIC-CODE/WAIC-CODE-0012-04) |
+| テキスト入力フィールドとラベル (title 属性) | [WAIC-TEST-0012-05](https://github.com/waic/as_test/blob/master/WAIC-TEST/HTML/WAIC-TEST-0012-05.txt) | [WAIC-CODE-0012-05](https://waic.github.io/as_test/WAIC-CODE/WAIC-CODE-0012-05) |
 | longdesc 属性 | [WAIC-TEST-0013-01](https://github.com/waic/as_test/blob/master/WAIC-TEST/HTML/WAIC-TEST-0013-01.txt) | [WAIC-CODE-0013-01](https://waic.github.io/as_test/WAIC-CODE/WAIC-CODE-0013-01) |
 | 順序付きリスト (ol 要素) | [WAIC-TEST-0014-01](https://github.com/waic/as_test/blob/master/WAIC-TEST/HTML/WAIC-TEST-0014-01.txt) | [WAIC-CODE-0014-01](https://waic.github.io/as_test/WAIC-CODE/WAIC-CODE-0014-01) |
 | ul 要素に指定した順序なしリストが表示・読み上げされるかの確認 | [WAIC-TEST-0014-02](https://github.com/waic/as_test/blob/master/WAIC-TEST/HTML/WAIC-TEST-0014-02.txt) | [WAIC-CODE-0014-02](https://waic.github.io/as_test/WAIC-CODE/WAIC-CODE-0014-02) |
