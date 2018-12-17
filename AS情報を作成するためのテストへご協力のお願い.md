@@ -69,8 +69,7 @@
 | インラインフレームの説明 (title 属性) | [WAIC-TEST-0017-01](https://github.com/waic/as_test/blob/master/WAIC-TEST/HTML/WAIC-TEST-0017-01.txt) | [WAIC-CODE-0017-01](https://waic.github.io/as_test/WAIC-CODE/WAIC-CODE-0017-01) |
 | インラインフレームによるブロックスキップ | [WAIC-TEST-0017-02](https://github.com/waic/as_test/blob/master/WAIC-TEST/HTML/WAIC-TEST-0017-02.txt) | [WAIC-CODE-0017-01](https://waic.github.io/as_test/WAIC-CODE/WAIC-CODE-0017-01) |
 | fieldset 要素及び legend 要素によるグループ化 (ラジオボタン) | [WAIC-TEST-0018-01](https://github.com/waic/as_test/blob/master/WAIC-TEST/HTML/WAIC-TEST-0018-01.txt) | [WAIC-CODE-0018-01](https://waic.github.io/as_test/WAIC-CODE/WAIC-CODE-0018-01) |
-| fieldset 要素及び legend 要素によるグループ化 (チェックボックス)
- | [WAIC-TEST-0018-02](https://github.com/waic/as_test/blob/master/WAIC-TEST/HTML/WAIC-TEST-0018-02.txt) | [WAIC-CODE-0018-02](https://waic.github.io/as_test/WAIC-CODE/WAIC-CODE-0018-02) |
+| fieldset 要素及び legend 要素によるグループ化 (チェックボックス) | [WAIC-TEST-0018-02](https://github.com/waic/as_test/blob/master/WAIC-TEST/HTML/WAIC-TEST-0018-02.txt) | [WAIC-CODE-0018-02](https://waic.github.io/as_test/WAIC-CODE/WAIC-CODE-0018-02) |
 | fieldset 要素及び legend 要素によるグループ化 (テキスト入力フィールド) | [WAIC-TEST-0018-03](https://github.com/waic/as_test/blob/master/WAIC-TEST/HTML/WAIC-TEST-0018-03.txt) | [WAIC-CODE-0018-03](https://waic.github.io/as_test/WAIC-CODE/WAIC-CODE-0018-03) |
 | リンクの目的の特定 (リスト項目) | [WAIC-TEST-0019-01](https://github.com/waic/as_test/blob/master/WAIC-TEST/HTML/WAIC-TEST-0019-01.txt) | [WAIC-CODE-0019-01](https://waic.github.io/as_test/WAIC-CODE/WAIC-CODE-0019-01) |
 | リンクの目的の特定 (段落) | [WAIC-TEST-0019-02](https://github.com/waic/as_test/blob/master/WAIC-TEST/HTML/WAIC-TEST-0019-02.txt) | [WAIC-CODE-0019-02](https://waic.github.io/as_test/WAIC-CODE/WAIC-CODE-0019-02) |
